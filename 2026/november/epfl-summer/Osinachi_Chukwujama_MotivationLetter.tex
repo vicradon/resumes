@@ -2,10 +2,10 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
-\usepackage[margin=2cm]{geometry}
+\usepackage[margin=1.7cm]{geometry}
 \usepackage[hidelinks]{hyperref}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.6em}
+\setlength{\parskip}{0.5em}
 \pagestyle{empty}
 
 \begin{document}
@@ -30,11 +30,13 @@ Dear Members of the Selection Committee,
 
 I am a first-year student in the Erasmus Mundus Joint Master in Intelligent Photonics (iPSRS), currently at Université Jean Monnet in Saint-Étienne, and I am applying to Summer@EPFL to spend summer 2027 working on inverse problems in imaging. My preferred supervisors are Prof.\ Volkan Cevher, Prof.\ Wenzel Jakob and Prof.\ Sabine Süsstrunk.
 
-What draws me to inverse problems is that they sit exactly where my two interests meet. My optics coursework has taught me to think in forward models: a lens performs a Fourier transform, blur is a convolution, an image is the result of light passing through a physical system. Separately, I have spent the past months studying generative models from first principles. I derived and implemented denoising diffusion (DDPM) and optimal-transport conditional flow matching in PyTorch, from the ELBO and the continuity equation through to training and sampling. Inverse problems are the question that joins these two threads: given a known forward model and a learned prior, how do we recover the image that the measurement hides? Plug-and-play methods built on flow-matching priors, such as PnP-Flow, showed me how directly my generative modelling work can serve reconstruction, and I want to learn this properly from researchers who work on it.
+Inverse problems sit at the heart of what I think matters most today: turning raw data into forms we can understand and use. As AI makes intelligence cheaper and more plentiful, I believe the human contribution increasingly lies in understanding data from unsolved problems well enough to present it usefully. That has been my aim this semester with data from optical systems. In a laboratory session on spatial light modulation, I generated diffraction gratings in MATLAB, displayed them on a spatial light modulator, and computed the gratings' spatial frequencies from the measured diffraction patterns, relating what the camera recorded to the Fourier transform of what I had displayed. In my digital holography course, I propagated apertures with the Fresnel approximation and watched the effect: a forward model that holographic reconstruction then has to invert.
+
+Speaking with professors at the Hubert Curien Laboratory helped me connect these experiences. I learnt that the penalty term in an inverse problem can be read as a prior, for instance a Markov random field, and that the solution can then be explored by sampling with Markov chain Monte Carlo. This gave me a probabilistic way into inverse problems, and it linked naturally to my own study of generative models: I have derived and implemented denoising diffusion (DDPM), itself a learned Markov chain, and optimal-transport conditional flow matching in PyTorch. Methods such as PnP-Flow, which use a flow-matching model as the prior inside a reconstruction algorithm, showed me how directly that work can serve inverse problems.
 
 Each of the three groups would teach me a different side of this problem. In Prof.\ Cevher's group, I would like to understand the optimisation behind reconstruction algorithms, including when iterative schemes with learned components converge and how fast. Prof.\ Jakob's work on differentiable and inverse rendering is the most physical form of the problem, recovering a scene by differentiating through a model of light transport, which connects directly to my photonics training. Prof.\ Süsstrunk's work on image restoration with generative models is closest to what I have already built, and would let me apply my diffusion and flow-matching experience to real imaging tasks.
 
-I would also bring practical engineering experience. I hold a First Class degree in Mechanical Engineering, graduating in the top 4\% of my department, and I worked for several years as a software engineer and technical lead, writing tested, maintainable Python and running CI pipelines on large codebases. For my final-year project, I trained a YOLOv5 detector and deployed it on an NVIDIA Jetson Nano with TensorRT, cutting processing time by 44\%. This semester I have worked hands-on with spatial light modulators, generating diffraction gratings and Fresnel lens phase patterns in MATLAB and analysing the resulting diffraction patterns. I am used to moving between equations, code and experiment, and to working independently when the path is not yet clear.
+I would also bring practical engineering experience. I hold a First Class degree in Mechanical Engineering, graduating in the top 4\% of my department, and I worked for several years as a software engineer and technical lead, writing tested, maintainable Python and running CI pipelines on large codebases. For my final-year project, I trained a YOLOv5 detector and deployed it on an NVIDIA Jetson Nano with TensorRT, cutting processing time by 44\%. I am used to moving between equations, code and experiment, and to working independently when the path is not yet clear.
 
 I am available from 1 June to 31 August 2027 and would welcome a stay of around twelve weeks. Thank you for considering my application. I would be glad to discuss how I could contribute to any of these groups.
 
