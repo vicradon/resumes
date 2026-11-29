@@ -68,9 +68,10 @@ Federal University of Technology, Owerri (FUTO), Nigeria. CGPA: 4.56/5.00 (First
 \item Ran live inference on the drone's camera stream via ONNX, then deployed on an NVIDIA Jetson Nano with TensorRT, cutting processing time by 44\%.
 \end{rSubsection}
 
-\begin{rSubsection}{Four-Wheeled Mobile Robot with ROS and Arduino}{2022}{Personal project, documented at \href{https://engineering.osinachi.me/}{engineering.osinachi.me}}{}
-\item Built a four-wheeled robot on ROS Noetic, with an Arduino Uno programmed in C++ integrated as a ROS node.
-\item Began porting the robot to ROS 2; wrote about running ROS Noetic across multiple machines and Docker containers.
+\begin{rSubsection}{Teleoperated Four-Wheeled Robot (ROS Noetic, Raspberry Pi, Arduino)}{2022}{Personal project, code at \href{https://github.com/vicradon/archive/tree/main/robotcar}{github.com/vicradon/archive/tree/main/robotcar}}{}
+\item Wrote C++ firmware (PlatformIO) for an Arduino Uno running as a rosserial node: drives four DC motors through a motor shield and publishes left/right wheel-tick readings.
+\item Defined a custom ROS message mapping gamepad input to drive, speed and brake commands; one launch file runs nodes across a PC and the on-board Raspberry Pi.
+\item Began porting the robot to ROS 2; wrote about multi-machine ROS setups at \href{https://engineering.osinachi.me/}{engineering.osinachi.me}.
 \end{rSubsection}
 
 \begin{rSubsection}{Spatial Light Modulator (SLM) Laboratory Practical}{2026}{iPSRS M1 coursework}{Université Jean Monnet}
