@@ -23,8 +23,8 @@
 \begin{rSection}{Profile}
 Photonics master's student (image, vision and optics track) with a First Class degree in Mechanical
 Engineering and several years as a software engineer. I have trained and transfer-learned object
-detection and classification models in PyTorch, and deployed them on embedded GPUs; I have also built ROS robots
-with Arduino in C++. I bring an optics background from spatial light modulator lab work and interferometry
+detection and classification models in PyTorch, and deployed them on embedded GPUs; I also built a ROS mobile robot
+with C++ Arduino firmware and SLAM in simulation. I bring an optics background from spatial light modulator lab work and interferometry
 coursework, and a mechanical engineer's feel for 3D geometry and CAD.
 \end{rSection}
 
@@ -54,7 +54,7 @@ Federal University of Technology, Owerri (FUTO), Nigeria. CGPA: 4.56/5.00 (First
 \textbf{ML engineering} & PyTorch, ONNX export, TensorRT optimisation on NVIDIA Jetson Nano; generative models (DDPM, flow matching) \\
 \textbf{Optics \& maths} & Fourier optics, SLM phase-pattern design, interferometry, probability \\
 \textbf{Software} & Python (proficient), C++ (university course at FUTO; Arduino microcontroller projects), MATLAB, Go, TypeScript; Git, Linux, CI/CD, automated testing, PostgreSQL \\
-\textbf{Robotics \& mechanical} & ROS Noetic and ROS 2, Arduino (C++), ROS path planning (Gazebo, RViz), CAD and 3D printing \\
+\textbf{Robotics \& mechanical} & ROS Noetic and ROS 2, SLAM (gmapping), rosserial and Arduino (C++), path planning (Gazebo, RViz), CAD and 3D printing \\
 \textbf{Languages} & English: C1 (IELTS 8.0) \\
 \end{tabular}
 
@@ -68,10 +68,11 @@ Federal University of Technology, Owerri (FUTO), Nigeria. CGPA: 4.56/5.00 (First
 \item Ran live inference on the drone's camera stream via ONNX, then deployed on an NVIDIA Jetson Nano with TensorRT, cutting processing time by 44\%.
 \end{rSubsection}
 
-\begin{rSubsection}{Teleoperated Four-Wheeled Robot (ROS Noetic, Raspberry Pi, Arduino)}{2022}{Personal project, code at \href{https://github.com/vicradon/archive/tree/main/robotcar}{github.com/vicradon/archive/tree/main/robotcar}}{}
-\item Wrote C++ firmware (PlatformIO) for an Arduino Uno running as a rosserial node: drives four DC motors through a motor shield and publishes left/right wheel-tick readings.
-\item Defined a custom ROS message mapping gamepad input to drive, speed and brake commands; one launch file runs nodes across a PC and the on-board Raspberry Pi.
-\item Began porting the robot to ROS 2; wrote about multi-machine ROS setups at \href{https://engineering.osinachi.me/}{engineering.osinachi.me}.
+\begin{rSubsection}{Four-Wheeled Mobile Robot with ROS, Raspberry Pi and Arduino}{2022}{Personal project, code at \href{https://github.com/vicradon/archive/tree/main/robotcar}{github.com/vicradon/archive/tree/main/robotcar}}{}
+\item Designed and built a teleoperated four-wheeled robot end to end on ROS Noetic, with a Raspberry Pi as the on-board computer and an Arduino Uno with a motor shield driving four DC motors.
+\item Wrote the Arduino firmware in C++ (PlatformIO) as a rosserial node that executes drive, speed and braking commands and streams left/right wheel-tick data back to ROS.
+\item Designed a custom ROS message and gamepad teleoperation pipeline, and deployed the system across two machines (PC and on-board Pi) from a single launch file.
+\item Implemented SLAM with gmapping in simulation to build 2D occupancy-grid maps, and started porting the stack to ROS 2.
 \end{rSubsection}
 
 \begin{rSubsection}{Spatial Light Modulator (SLM) Laboratory Practical}{2026}{iPSRS M1 coursework}{Université Jean Monnet}
