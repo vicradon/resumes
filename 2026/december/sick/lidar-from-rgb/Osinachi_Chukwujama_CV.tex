@@ -1,0 +1,101 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Professional CV (Trey Hunner, LaTeXTemplates.com)
+% Requires resume.cls in the same directory.
+% Tailored for: SICK AG, Mandatory Internship / Thesis: LiDAR Generation from RGB Images (Req. 38374)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass{resume}
+
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[hidelinks]{hyperref}
+
+\name{Osinachi Chukwujama}
+\address{Saint-Étienne, France}
+\address{\href{mailto:osinachi.chukwujama@gmail.com}{osinachi.chukwujama@gmail.com} \\ +33 6 51 41 94 14}
+\address{\href{https://github.com/vicradon}{github.com/vicradon} \\ \href{https://www.linkedin.com/in/chukwujama-osinachi/}{linkedin.com/in/chukwujama-osinachi}}
+
+\begin{document}
+
+\begin{rSection}{Profile}
+Photonics master's student with a First Class degree in Mechanical Engineering and several years as a software engineer.
+I work where 3D perception, optics and deep learning meet: I built a ROS robot with a 2D LiDAR and SLAM, deployed real-time vision
+models on embedded GPUs, and studied diffusion models in PyTorch. I want to apply this to generating realistic LiDAR data from camera images.
+\end{rSection}
+
+\begin{rSection}{Interests}
+3D perception, LiDAR and camera sensor fusion, depth estimation, generative models (diffusion), neural rendering.
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+
+{\bf Erasmus Mundus Joint Master, Intelligent Photonics (iPSRS)} \hfill {September 2026 -- 2028}\\
+M1, Optics, Image, Vision and Multimedia, Université Jean Monnet, Saint-Étienne, France; spring 2027 at the University
+of Eastern Finland\\
+\textit{Relevant coursework:} digital image processing, Fourier optics, digital holography, scientific computing with Python.
+
+{\bf Bachelor of Engineering, Mechanical Engineering} \hfill {November 2017 -- August 2023}\\
+Federal University of Technology, Owerri (FUTO), Nigeria. CGPA: 4.56/5.00 (First Class),\\
+96th percentile in the department; best graduating student in Industrial and Production Engineering.
+
+\end{rSection}
+
+\begin{rSection}{Skills}
+
+\begin{tabular}{ @{} l @{\hspace{4ex}} p{0.72\textwidth} }
+\textbf{Machine learning} & PyTorch, diffusion models (DDPM) and flow matching, transfer learning, object detection (YOLOv5), ONNX, TensorRT \\
+\textbf{3D \& sensors} & 2D LiDAR and laser scans, ROS Noetic (ROS 2 port started), SLAM (gmapping), wheel encoders, cameras \\
+\textbf{Optics} & Fourier optics, image formation, SLM phase-pattern design \\
+\textbf{Programming} & Python (proficient), C++, MATLAB, Go; Git, Linux, CI/CD \\
+\textbf{Languages} & English: C1 (IELTS 8.0) \\
+\end{tabular}
+
+\end{rSection}
+
+\begin{rSection}{Projects}
+
+\begin{rSubsection}{Four-Wheeled Mobile Robot with 2D LiDAR, ROS, Raspberry Pi and Arduino}{2022}{Personal project, code at \href{https://github.com/vicradon/robotcar}{github.com/vicradon/robotcar}}{}
+\item Built a teleoperated four-wheeled robot end to end on ROS Noetic: a Raspberry Pi as the on-board computer and an Arduino Uno with a motor shield driving four DC motors, later fitted with a 2D LiDAR.
+\item Wrote the Arduino firmware in C++ (PlatformIO) as a rosserial node that executes drive commands and streams wheel-encoder ticks back to ROS.
+\item Implemented SLAM with gmapping in simulation to build 2D occupancy-grid maps from laser scans, and started porting the stack to ROS 2.
+\end{rSubsection}
+
+\begin{rSubsection}{Generative Modelling from First Principles}{2026}{Self-directed study}{}
+\item Studied and implemented diffusion models (DDPM) and flow matching in PyTorch, covering training and sampling; wrote a forward-diffusion noising tool in Go for synthetic data generation.
+\end{rSubsection}
+
+\begin{rSubsection}{Surveillance Drone with Real-Time Object Detection}{August 2023 -- March 2024}{Undergraduate final project and follow-up, supervised by Prof.\ O.O.\ Obiukwu}{MEE, FUTO}
+\item Collected and annotated a three-class image dataset and fine-tuned a pretrained YOLOv5 model by transfer learning (70\% mAP), running live inference on the drone's camera stream via ONNX.
+\item Deployed the model on an NVIDIA Jetson Nano (embedded Linux) with TensorRT, cutting processing time by 44\%.
+\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Work Experience}
+
+\begin{rSubsection}{Dstrct Group}{March 2025 -- May 2026}{Backend Engineer / Technical Lead}{Lagos, Nigeria}
+\item Core engineer and technical lead on an enterprise platform of nearly 1,000 files (GraphQL, NestJS, PostgreSQL); turned client requirements into engineering tasks.
+\end{rSubsection}
+
+\begin{rSubsection}{Hotels.ng}{June 2024 -- January 2026}{Software/DevOps Engineer (part-time)}{Lagos, Nigeria}
+\item Built a concurrent Python/Celery application distributing AI workloads over RabbitMQ; wrote CI/CD pipelines, automated tests and logging tooling that improved monitoring coverage by over 70\%.
+\end{rSubsection}
+
+
+\begin{rSubsection}{Generative CAD}{December 2021 -- June 2022}{Robotics \& 3D Printing Industrial Trainee}{Lagos, Nigeria}
+\item Designed 3D models from customer requirements and printed prototypes (PLA, ABS) to validate them; developed ROS path planning simulated in Gazebo and RViz.
+\end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Teamwork and Communication}
+\item \textbf{Microsoft Certified Trainer} and former \textbf{Microsoft Learn Student Ambassador}: trained over 300 students in software, cloud and AI.
+\item \textbf{Director of Research, Mechanical Engineering, FUTO}: ran hands-on training in machine learning, microcontrollers and 3D printing for 50+ students and staff. Co-founder of Hack4FUTO.
+\end{rSection}
+
+\end{document}
